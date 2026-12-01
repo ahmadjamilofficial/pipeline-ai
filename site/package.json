@@ -112,7 +112,7 @@
 		"semver": "7.7.3",
 		"tailwind-merge": "2.6.0",
 		"tailwindcss-animate": "1.0.7",
-		"tzdata": "1.0.46",
+		"tzdata": "1.0.54",
 		"ua-parser-js": "1.0.41",
 		"ufuzzy": "npm:@leeoniya/ufuzzy@1.0.10",
 		"undici": "6.22.0",
